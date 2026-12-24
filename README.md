@@ -1,6 +1,8 @@
 # Zachary Roth
 
-I build BetterOff and publish developer tools through Raintree Technology.
+I build BetterOff, an AI finance workspace for the self-employed: books and a weekly tax set-aside, with the household on the same return.
+
+Through Raintree Technology, I build custom AI agents for mid-market companies and publish open-source tools: [docpull](https://github.com/raintree-technology/docpull), [HIG Doctor](https://github.com/raintree-technology/hig-doctor) and [PolicyStrata](https://github.com/raintree-technology/policystrata).
 
 ## BetterOff
 
